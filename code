@@ -1,0 +1,165 @@
+i = 0                                                     # MỞ ĐẦU
+print("\n   bạn đã sẵn sàng làm bài kiểm tra chưa?")    
+print("         1. có","         2. không")
+while i < 1:                                                            # chắc chắn nguời dùng chọn đúng "có" và "không"
+        yesno = int(input("   Mời bạn chọn: ")) 
+        if yesno in [1, 2]:                                 
+            i = 1
+        else:
+            print("   Lựa chọn không hợp lệ. Vui lòng chọn lại.")
+                                                                            # END
+                                                                            # CHỌN LỌC
+def new_func():
+    x = 0
+    while x < 1:                                                    # phòng hờ sai sót
+        tra_loi = int(input("   Mời bạn chọn: "))
+        if tra_loi in [1, 2, 3]:
+            x = 1
+        else:
+            print("   Lựa chọn không hợp lệ. Vui lòng chọn lại.")
+    return tra_loi
+
+match yesno:                                                            # chuyển ng dùng theo hướng lựa cho "có" và "không" làm bài kiểm tra
+        case 2:                                                             # END
+            print("   Bạn đã chọn không làm bài kiểm tra. Hẹn gặp lại!")    
+        case 1:
+            reset = 0
+            while reset < 1:                                                             # BẮT ĐẦU LÀM BÀI
+                print("   DẠNG BÀI KIỂM TRA: TRẮC NGHIỆM")
+                print("   SỐ CÂU HỎI: 10 CÂU")
+                dap_an = float(0)                                               # điểm số của người dùng
+                cau_sai = ""                                                    # chuỗi lưu các câu trả lời sai của người dùng
+
+                print("   Câu 1. Từ \"Gia đình\" trong tiếng Anh là gì?")
+                print("         1. Family")
+                print("         2. Friend")
+                print("         3. Father")
+
+                tra_loi = new_func()
+                if tra_loi == 1:                                                # tính điểm cho người dùng
+                    dap_an += 1
+                else:
+                    cau_sai = cau_sai + "Câu 1: Bạn chọn " + str(tra_loi) + " (Đáp án đúng: 1. Family)\n"
+
+                print("\n   Câu 2. Từ \"Giáo dục\" trong tiếng Anh là gì?")
+                print("         1. School")
+                print("         2. Education")
+                print("         3. Teacher")
+
+                tra_loi = new_func()
+                if tra_loi == 2:                                                # tính điểm cho người dùng
+                    dap_an += 1
+                else:
+                    cau_sai = cau_sai + "Câu 2: Bạn chọn " + str(tra_loi) + " (Đáp án đúng: 2. Education)\n"
+
+                print("\n   Câu 3. Từ \"Sức khỏe\" trong tiếng Anh là gì?")
+                print("         1. Doctor")
+                print("         2. Sick")
+                print("         3. Health")
+
+                tra_loi = new_func()
+                if tra_loi == 3:
+                    dap_an += 1
+                else:
+                    cau_sai = cau_sai + "Câu 3: Bạn chọn " + str(tra_loi) + " (Đáp án đúng: 3. Health)\n"
+
+                print("\n   Câu 4. Từ \"Thể thao\" trong tiếng Anh là gì?")
+                print("         1. Sport")
+                print("         2. Game")
+                print("         3. Play")
+
+                tra_loi = new_func()
+                if tra_loi == 1:
+                    dap_an += 1
+                else:
+                    cau_sai = cau_sai + "Câu 4: Bạn chọn " + str(tra_loi) + " (Đáp án đúng: 1. Sport)\n"
+
+                print("\n   Câu 5. Từ \"Âm nhạc\" trong tiếng Anh là gì?")
+                print("         1. Music")
+                print("         2. Song")
+                print("         3. Dance")
+
+                tra_loi = new_func()
+                if tra_loi == 1:
+                    dap_an += 1
+                else:
+                    cau_sai = cau_sai + "Câu 5: Bạn chọn " + str(tra_loi) + " (Đáp án đúng: 1. Music)\n"
+                
+                print("\n   Câu 6. Từ \"Bored\" có nghĩa là gì?")
+                print("         1. Hào hứng")  
+                print("         2. Chán nản")
+                print("         3. Mệt mỏi")
+
+                tra_loi = new_func()
+                if tra_loi == 2:
+                    dap_an += 1
+                else:
+                    cau_sai = cau_sai + "Câu 6: Bạn chọn " + str(tra_loi) + " (Đáp án đúng: 2. Chán nản)\n"
+                
+                print("\n   Câu 7. Từ \"Tired\" có nghĩa là gì?")
+                print("         1. chán nản")
+                print("         2. Hào hứng")
+                print("         3. Mệt mỏi")
+
+                tra_loi = new_func()
+                if tra_loi == 3:
+                    dap_an += 1
+                else:
+                    cau_sai = cau_sai + "Câu 7: Bạn chọn " + str(tra_loi) + " (Đáp án đúng: 3. Mệt mỏi)\n"
+                
+                print("\n   Câu 8. Từ \"Confused\" có nghĩa là gì?")
+                print("         1. Hào hứng")
+                print("         2. Bối rối")
+                print("         3. Mệt mỏi")
+
+                tra_loi = new_func()
+                if tra_loi == 2:
+                    dap_an += 1
+                else:
+                    cau_sai = cau_sai + "Câu 8: Bạn chọn " + str(tra_loi) + " (Đáp án đúng: 2. Bối rối)\n"
+                
+                print("\n   Câu 9. Từ \"Nervous\" có nghĩa là gì?")
+                print("         1. Lo lắng")
+                print("         2. Hào hứng")
+                print("         3. Mệt mỏi")
+
+                tra_loi = new_func()
+                if tra_loi == 1:
+                    dap_an += 1
+                else:
+                    cau_sai = cau_sai + "Câu 9: Bạn chọn " + str(tra_loi) + " (Đáp án đúng: 1. Lo lắng)\n"
+
+                print("\n   Câu 10. Từ \"Happy\" có nghĩa là gì?")
+                print("         1. Lo lắng")
+                print("         2. Vui vẻ")
+                print("         3. Mệt mỏi")
+
+                tra_loi = new_func()
+                if tra_loi == 2:
+                    dap_an += 1
+                else:
+                    cau_sai = cau_sai + "Câu 10: Bạn chọn " + str(tra_loi) + " (Đáp án đúng: 2. Vui vẻ)\n"
+            
+                                                                                                            # END
+                print("   Bạn đã hoàn thành bài kiểm tra. Điểm số của bạn là: ", dap_an, "/ 10\n")          # tính điểm và sếp loại theo số điểm bài kiểm tra
+                if dap_an >= 8:
+                    print("   Chúc mừng bạn đã đạt điểm cao!\n")
+                elif dap_an >= 5:
+                    print("   Bạn đã đạt điểm trung bình. Cố gắng hơn nữa nhé!\n")
+                else:
+                    print("   Bạn cần cố gắng hơn nữa. Hãy học tập chăm chỉ hơn!\n")
+                print("   Các câu bạn trả lời sai là:\n", cau_sai, "\n")                                          # in lại đáp án sai của người sử dụng
+                print("bạn có muốn làm lại không?")
+                print("     1.có        2.không")
+                x = 0
+                while x < 1:
+                    dn = int(input("lựa chọn của bạn: "))
+                    if dn in [1, 2]:
+                        x = 1
+                    else:
+                        print("   Lựa chọn không hợp lệ. Vui lòng chọn lại.")
+                if dn == 2:
+                    print("Cảm ơn bạ đã thức hiện bài test, chúc bạn một ngày tốt lành.")
+                    reset = 1
+                else:
+                    print("chúc bạn làm bài vui vẻ!")
